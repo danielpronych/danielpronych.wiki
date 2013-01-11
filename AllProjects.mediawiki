@@ -1,0 +1,12 @@
+==All Projects==
+
+* Personal
+** Python:
+*** PyRomanNumeral: [[Code Repository | https://github.com/danielpronych/pyromannumeral/]] | [[Documentation | http://danielpronych.github.com/pyromannumeral/]]
+
+* Apps4Good
+** What is My Poll: [[Code Repository | https://github.com/apps4good/What-s-My-Poll-Station/ ]] | [[Production Website | http://whereismypoll.com/]]
+
+* HackRegina
+** 2012
+*** YQRVotes: [[Code Repository | https://github.com/machinationx/YQRVotes/]]
